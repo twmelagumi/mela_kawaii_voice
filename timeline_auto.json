@@ -1,11 +1,25 @@
 [
   {
+    "date": "2026-11-30",
+    "type": "stream",
+    "title": "真エンディングへ！ENGLISH PEAK STREAMのじゃ！",
+    "url": "https://www.youtube.com/watch?v=ikySBdfCJI0",
+    "upcoming": true,
+    "start": "2026-11-30T03:00:00Z"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "stream",
+    "title": "楽曲オタクのボカロ＆アニソン歌枠なのじゃ！",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "upcoming": true,
+    "start": "2026-11-30T10:00:00Z"
+  },
+  {
     "date": "2026-11-29",
     "type": "stream",
-    "title": "【アソビ大全】「運」の熱千めら VS「ありえんスマート」の鈴鳴つづり",
-    "url": "https://www.youtube.com/watch?v=7C-pjZpPWfM",
-    "upcoming": true,
-    "start": "2026-11-29T10:00:00Z"
+    "title": "【アソビ大全】「ドパマンダー」の熱千めら VS「PONヤギ」の鈴鳴つづり",
+    "url": "https://www.youtube.com/watch?v=7C-pjZpPWfM"
   },
   {
     "date": "2026-11-28",
