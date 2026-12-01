@@ -1,5 +1,96 @@
 [
   {
+    "title": "平行線",
+    "artist": "さユり",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:09:25",
+    "end": "00:14:27",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "マーシャル・マキシマイザー",
+    "artist": "柊マグネタイト feat. 可不",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:15:53",
+    "end": "00:18:36",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "おもいでしりとり",
+    "artist": "DIALOGUE+",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:21:33",
+    "end": "00:25:52",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "ちっちゃな私",
+    "artist": "マサラダ feat. 重音テトSV",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:29:51",
+    "end": "00:33:40",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "Square Panic Serenade",
+    "artist": "高鴨穏乃(CV:悠木碧)、新子憧(CV:東山奈央)、松実玄(CV:花澤香菜)、松実宥(CV:MAKO)、鷺森灼(CV:内山夕実)",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:39:25",
+    "end": "00:42:59",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "あいたい星人",
+    "artist": "DECO*27 feat. 初音ミク",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:46:46",
+    "end": "00:49:41",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "adrenaline!!!",
+    "artist": "TrySail",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "00:54:20",
+    "end": "00:58:51",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "地球最後の告白を",
+    "artist": "kemu feat. GUMI",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "01:07:50",
+    "end": "01:12:18",
+    "streamDate": "2026-11-30",
+    "pick": true
+  },
+  {
+    "title": "アンノウン・マザーグース",
+    "artist": "wowaka feat. 初音ミク",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "01:21:18",
+    "end": "01:25:56",
+    "streamDate": "2026-11-30"
+  },
+  {
+    "title": "スイサイ／アンブレラ／ロクガツ／ドライフラワ",
+    "artist": "ツミキ feat. GUMI",
+    "category": "clip",
+    "url": "https://www.youtube.com/watch?v=N6QPIKudFmM",
+    "start": "01:57:31",
+    "end": "02:00:45",
+    "streamDate": "2026-11-30"
+  },
+  {
     "title": "千本桜",
     "artist": "WhiteFlame feat. 初音ミク",
     "category": "cover",
@@ -56,8 +147,7 @@
     "url": "https://www.youtube.com/watch?v=_NIc65kdfsI",
     "start": "00:53:21",
     "end": "00:56:39",
-    "streamDate": "2026-11-19",
-    "pick": true
+    "streamDate": "2026-11-19"
   },
   {
     "title": "殲琴・ダウルダブラ",
