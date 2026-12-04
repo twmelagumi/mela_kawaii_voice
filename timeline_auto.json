@@ -1,11 +1,23 @@
 [
   {
+    "date": "2026-12-05",
+    "type": "stream",
+    "title": "怖すぎて誤操作で配信終了したホラゲの続編「JSP2」なのじゃ",
+    "url": "https://www.youtube.com/watch?v=8BNwfVW4CrU",
+    "upcoming": true,
+    "start": "2026-12-05T10:30:00Z"
+  },
+  {
     "date": "2026-12-04",
     "type": "stream",
-    "title": "【視聴者参加型】わしと一緒に麻雀するのじゃ！",
-    "url": "https://www.youtube.com/watch?v=rsm6xNPb8Qc",
-    "upcoming": true,
-    "start": "2026-12-04T10:00:00Z"
+    "title": "【視聴者参加型】わしと一緒に麻雀するのじゃ！#ホロじゃん",
+    "url": "https://www.youtube.com/watch?v=rsm6xNPb8Qc"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "short",
+    "title": "ドパマンダーあるある #熱千めら #ホロライブ",
+    "url": "https://www.youtube.com/watch?v=5I4jiqTbVSw"
   },
   {
     "date": "2026-11-30",
