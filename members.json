@@ -80,11 +80,11 @@
     "channel": "@NatsuiroMatsuri"
   },
   {
-    "name": "Mori Calliope",
+    "name": "森カリオペ",
     "aliases": [
-      "森カリオペ",
       "カリオペ",
-      "Calliope"
+      "Calliope",
+      "Mori Calliope"
     ],
     "channel": "@MoriCalliope"
   },
@@ -137,5 +137,488 @@
       "Kazama Iroha"
     ],
     "channel": "@kazamairoha"
+  },
+  {
+    "name": "アユンダ・リス",
+    "aliases": [
+      "リス",
+      "Risu",
+      "Ayunda Risu"
+    ],
+    "channel": "@ayundarisu"
+  },
+  {
+    "name": "クレイジー・オリー",
+    "aliases": [
+      "オリー",
+      "Ollie",
+      "Kureiji Ollie"
+    ],
+    "channel": "@KureijiOllie"
+  },
+  {
+    "name": "オーロ・クロニー",
+    "aliases": [
+      "クロニー",
+      "Kronii",
+      "Ouro Kronii"
+    ],
+    "channel": "@OuroKronii"
+  },
+  {
+    "name": "シオリ・ノヴェラ",
+    "aliases": [
+      "シオリ",
+      "Novella",
+      "Shiori Novella"
+    ],
+    "channel": "@ShioriNovella"
+  },
+  {
+    "name": "さくらみこ",
+    "aliases": [
+      "みこ",
+      "Sakura Miko"
+    ],
+    "channel": "@SakuraMiko"
+  },
+  {
+    "name": "星街すいせい",
+    "aliases": [
+      "すいせい",
+      "Hoshimachi Suisei"
+    ],
+    "channel": "@HoshimachiSuisei"
+  },
+  {
+    "name": "轟はじめ",
+    "aliases": [
+      "はじめ",
+      "Todoroki Hajime"
+    ],
+    "channel": "@TodorokiHajime"
+  },
+  {
+    "name": "アーニャ・メルフィッサ",
+    "aliases": [
+      "アーニャ",
+      "Anya",
+      "Anya Melfissa"
+    ],
+    "channel": "@AnyaMelfissa"
+  },
+  {
+    "name": "一条莉々華",
+    "aliases": [
+      "莉々華",
+      "Ichijou Ririka"
+    ],
+    "channel": "@IchijouRirika"
+  },
+  {
+    "name": "音乃瀬奏",
+    "aliases": [
+      "奏",
+      "Otonose Kanade"
+    ],
+    "channel": "@OtonoseKanade"
+  },
+  {
+    "name": "儒烏風亭らでん",
+    "aliases": [
+      "らでん",
+      "Juufuutei Raden"
+    ],
+    "channel": "@JuufuuteiRaden"
+  },
+  {
+    "name": "ときのそら",
+    "aliases": [
+      "Tokino Sora"
+    ],
+    "channel": "UCp6993wxpyDPHUpavwDFqgg"
+  },
+  {
+    "name": "ロボ子さん",
+    "aliases": [
+      "Robocosan"
+    ],
+    "channel": "UCDqI2jOz0weumE8s7paEk6g"
+  },
+  {
+    "name": "アキ・ローゼンタール",
+    "aliases": [
+      "Aki Rosenthal"
+    ],
+    "channel": "UCFTLzh12_nrtzqBPsTCqenA"
+  },
+  {
+    "name": "赤井はあと",
+    "aliases": [
+      "Akai Haato"
+    ],
+    "channel": "UC1CfXB_kRs3C-zaeTG3oGyg"
+  },
+  {
+    "name": "白上フブキ",
+    "aliases": [
+      "Shirakami Fubuki"
+    ],
+    "channel": "UCdn5BQ06XqgXoAxIhbqw5Rg"
+  },
+  {
+    "name": "癒月ちょこ",
+    "aliases": [
+      "Yuzuki Choco"
+    ],
+    "channel": "UC1suqwovbL1kzsoaZgFZLKg"
+  },
+  {
+    "name": "大神ミオ",
+    "aliases": [
+      "Ookami Mio"
+    ],
+    "channel": "UCp-5t9SrOQwXMU7iIjQfARg"
+  },
+  {
+    "name": "猫又おかゆ",
+    "aliases": [
+      "Nekomata Okayu"
+    ],
+    "channel": "UCvaTdHTWBGv3MKj3KVqJVCw"
+  },
+  {
+    "name": "戌神ころね",
+    "aliases": [
+      "Inugami Korone"
+    ],
+    "channel": "UChAnqc_AY5_I3Px5dig3X1Q"
+  },
+  {
+    "name": "兎田ぺこら",
+    "aliases": [
+      "Usada Pekora"
+    ],
+    "channel": "UC1DCedRgGHBdm81E1llLhOQ"
+  },
+  {
+    "name": "不知火フレア",
+    "aliases": [
+      "Shiranui Flare"
+    ],
+    "channel": "UCvInZx9h3jC2JzsIzoOebWg"
+  },
+  {
+    "name": "白銀ノエル",
+    "aliases": [
+      "Shirogane Noel"
+    ],
+    "channel": "UCdyqAaZDKHXg4Ahi7VENThQ"
+  },
+  {
+    "name": "宝鐘マリン",
+    "aliases": [
+      "Houshou Marine"
+    ],
+    "channel": "UCCzUftO8KOVkV4wQG1vkUvg"
+  },
+  {
+    "name": "角巻わため",
+    "aliases": [
+      "Tsunomaki Watame"
+    ],
+    "channel": "UCqm3BQLlJfvkTsX_hvm0UmA"
+  },
+  {
+    "name": "常闇トワ",
+    "aliases": [
+      "Tokoyami Towa"
+    ],
+    "channel": "UC1uv2Oq6kNxgATlCiez59hw"
+  },
+  {
+    "name": "姫森ルーナ",
+    "aliases": [
+      "Himemori Luna"
+    ],
+    "channel": "UCa9Y57gfeY0Zro_noHRVrnw"
+  },
+  {
+    "name": "雪花ラミィ",
+    "aliases": [
+      "Yukihana Lamy"
+    ],
+    "channel": "UCFKOVgVbGmX65RxO3EtH3iw"
+  },
+  {
+    "name": "桃鈴ねね",
+    "aliases": [
+      "Momosuzu Nene"
+    ],
+    "channel": "UCAWSyEs_Io8MtpY3m-zqILA"
+  },
+  {
+    "name": "ラプラス・ダークネス",
+    "aliases": [
+      "La+ Darknesss"
+    ],
+    "channel": "UCENwRMx5Yh42zWpzURebzTw"
+  },
+  {
+    "name": "鷹嶺ルイ",
+    "aliases": [
+      "Takane Lui"
+    ],
+    "channel": "UCs9_O1tRPMQTHQ-N_L6FU2g"
+  },
+  {
+    "name": "沙花叉クロヱ",
+    "aliases": [
+      "Sakamata Chloe"
+    ],
+    "channel": "UCIBY1ollUsauvVi4hW4cumw"
+  },
+  {
+    "name": "ムーナ・ホシノヴァ",
+    "aliases": [
+      "Moona Hoshinova"
+    ],
+    "channel": "UCP0BspO_AMEe3aQqqpo89Dg"
+  },
+  {
+    "name": "アイラニ・イオフィフティーン",
+    "aliases": [
+      "Airani Iofifteen"
+    ],
+    "channel": "UCAoy6rzhSf4ydcYjJw3WoVg"
+  },
+  {
+    "name": "パヴォリア・レイネ",
+    "aliases": [
+      "Pavolia Reine"
+    ],
+    "channel": "UChgTyjG-pdNvxxhdsXfHQ5Q"
+  },
+  {
+    "name": "ベスティア・ゼータ",
+    "aliases": [
+      "Vestia Zeta"
+    ],
+    "channel": "UCTvHWSfBZgtxE4sILOaurIQ"
+  },
+  {
+    "name": "こぼ・かなえる",
+    "aliases": [
+      "Kobo Kanaeru"
+    ],
+    "channel": "UCjLEmnpCNeisMxy134KPwWw"
+  },
+  {
+    "name": "小鳥遊キアラ",
+    "aliases": [
+      "Takanashi Kiara"
+    ],
+    "channel": "UCHsx4Hqa-1ORjQTh9TYDhww"
+  },
+  {
+    "name": "一伊那尓栖",
+    "aliases": [
+      "Ninomae Ina'nis"
+    ],
+    "channel": "UCMwGHR0BTZuLsmjY_NT5Pwg"
+  },
+  {
+    "name": "ワトソン・アメリア",
+    "aliases": [
+      "Watson Amelia"
+    ],
+    "channel": "UCyl1z3jo3XHR1riLFKG5UAg"
+  },
+  {
+    "name": "IRyS",
+    "aliases": [],
+    "channel": "UC8rcEBzJSleTkf_-agPM20g"
+  },
+  {
+    "name": "ハコス・ベールズ",
+    "aliases": [
+      "Hakos Baelz"
+    ],
+    "channel": "UCgmPnx-EEeOrZSg5Tiw7ZRQ"
+  },
+  {
+    "name": "ネリッサ・レイヴンクロフト",
+    "aliases": [
+      "Nerissa Ravencroft"
+    ],
+    "channel": "UC_sFNM0z0MWm9A6WlKPuMMg"
+  },
+  {
+    "name": "フワワ・アビスガード",
+    "aliases": [
+      "Fuwawa Abyssgard"
+    ],
+    "channel": "UCt9H_RpQzhxzlyBxFqrdHqA"
+  },
+  {
+    "name": "モココ・アビスガード",
+    "aliases": [
+      "Mococo Abyssgard"
+    ],
+    "channel": "UCt9H_RpQzhxzlyBxFqrdHqA"
+  },
+  {
+    "name": "エリザベス・ローズ・ブラッドフレイム",
+    "aliases": [
+      "Elizabeth Rose Bloodflame"
+    ],
+    "channel": "UCW5uhrG1eCBYditmhL0Ykjw"
+  },
+  {
+    "name": "ジジ・ムリン",
+    "aliases": [
+      "Gigi Murin"
+    ],
+    "channel": "UCDHABijvPBnJm7F-KlNME3w"
+  },
+  {
+    "name": "セシリア・イマーグリーン",
+    "aliases": [
+      "Cecilia Immergreen"
+    ],
+    "channel": "UCvN5h1ShZtc7nly3pezRayg"
+  },
+  {
+    "name": "ラオーラ・パンテーラ",
+    "aliases": [
+      "Raora Panthera"
+    ],
+    "channel": "UCl69AEx4MdqMZH7Jtsm7Tig"
+  },
+  {
+    "name": "虎金妃笑虎",
+    "aliases": [
+      "Koganei Niko"
+    ],
+    "channel": "UCuI_opAVX6qbxZY-a-AxFuQ"
+  },
+  {
+    "name": "水宮枢",
+    "aliases": [
+      "Mizumiya Su"
+    ],
+    "channel": "UCjk2nKmHzgH5Xy-C5qYRd5A"
+  },
+  {
+    "name": "輪堂千速",
+    "aliases": [
+      "Rindo Chihaya"
+    ],
+    "channel": "UCKMWFR6lAstLa7Vbf5dH7ig"
+  },
+  {
+    "name": "綺々羅々ヴィヴィ",
+    "aliases": [
+      "Kikirara Vivi"
+    ],
+    "channel": "UCGzTVXqMQHa4AgJVJIVvtDQ"
+  },
+  {
+    "name": "井月みちる",
+    "aliases": [
+      "Izuki Michiru"
+    ],
+    "channel": ""
+  },
+  {
+    "name": "花園さやか",
+    "aliases": [
+      "Hanazono Sayaka"
+    ],
+    "channel": ""
+  },
+  {
+    "name": "風白ゆき",
+    "aliases": [
+      "Kazeshiro Yuki"
+    ],
+    "channel": ""
+  },
+  {
+    "name": "湊あくあ",
+    "aliases": [
+      "Minato Aqua"
+    ],
+    "channel": "UC1opHUrw8rvnsadT-iGp7Cg"
+  },
+  {
+    "name": "紫咲シオン",
+    "aliases": [
+      "Murasaki Shion"
+    ],
+    "channel": "UCXTpFs_3PqI41qX2d9tL2Rw"
+  },
+  {
+    "name": "天音かなた",
+    "aliases": [
+      "Amane Kanata"
+    ],
+    "channel": "UCZlDXzGoo7d44bwdNObFacg"
+  },
+  {
+    "name": "桐生ココ",
+    "aliases": [
+      "Kiryu Coco"
+    ],
+    "channel": "UCS9uQI-jC3DE0L4IpXyvr6w"
+  },
+  {
+    "name": "がうる・ぐら",
+    "aliases": [
+      "Gawr Gura"
+    ],
+    "channel": "UCoSrY_IQQVpmIRZ9Xf-y93g"
+  },
+  {
+    "name": "九十九佐命",
+    "aliases": [
+      "Tsukumo Sana"
+    ],
+    "channel": "UCsUj0dszADCGbF3gNrQEuSQ"
+  },
+  {
+    "name": "セレス・ファウナ",
+    "aliases": [
+      "Ceres Fauna"
+    ],
+    "channel": "UCO_aKKYxn4tvrqPjcTzZ6EQ"
+  },
+  {
+    "name": "七詩ムメイ",
+    "aliases": [
+      "Nanashi Mumei"
+    ],
+    "channel": "UC3n5uGu18FoCy23ggWWp8tA"
+  },
+  {
+    "name": "火威青",
+    "aliases": [
+      "Hiodoshi Ao"
+    ],
+    "channel": "UCMGfV7TVTmHhEErVJg1oHBQ"
+  },
+  {
+    "name": "春先のどか",
+    "aliases": [
+      "Harusaki Nodoka"
+    ],
+    "channel": ""
+  },
+  {
+    "name": "友人A（えーちゃん）",
+    "aliases": [
+      "Friend A (A-chan)"
+    ],
+    "channel": ""
   }
 ]
