@@ -1,11 +1,17 @@
 [
   {
+    "date": "2026-12-13",
+    "type": "collab",
+    "title": "ボカロ語りまくりコラボなのじゃ！年表やプロフ帳も✨",
+    "url": "https://www.youtube.com/watch?v=BFjAR_MAw5Q",
+    "upcoming": true,
+    "start": "2026-12-13T10:00:00Z"
+  },
+  {
     "date": "2026-12-11",
     "type": "stream",
-    "title": "【JSP特別手当】そろそろ‘‘ガチ‘‘ホラゲに挑戦するのじゃ（閲覧注意）",
-    "url": "https://www.youtube.com/watch?v=ngXWeJstNqU",
-    "upcoming": true,
-    "start": "2026-12-11T10:00:00Z"
+    "title": "【JSP】序盤「余裕なのじゃ」後半「助けてほしいのじゃ…」",
+    "url": "https://www.youtube.com/watch?v=ngXWeJstNqU"
   },
   {
     "date": "2026-12-10",
