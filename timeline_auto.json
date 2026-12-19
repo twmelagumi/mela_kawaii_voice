@@ -1,11 +1,15 @@
 [
   {
     "date": "2026-12-19",
+    "type": "short",
+    "title": "潰さないでほしいのじゃー #スクイーズ #熱千めら",
+    "url": "https://www.youtube.com/watch?v=XDkYyRWyzik"
+  },
+  {
+    "date": "2026-12-19",
     "type": "stream",
     "title": "わしより運いいホロメン見つける #ホロ幸運研究所",
-    "url": "https://www.youtube.com/watch?v=5CumhTtWF-Y",
-    "upcoming": true,
-    "start": "2026-12-19T11:00:00Z"
+    "url": "https://www.youtube.com/watch?v=5CumhTtWF-Y"
   },
   {
     "date": "2026-12-18",
