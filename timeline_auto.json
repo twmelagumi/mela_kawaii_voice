@@ -1,11 +1,23 @@
 [
   {
+    "date": "2026-12-24",
+    "type": "stream",
+    "title": "【🔒メン限】おぬしらにクリスマスプレゼントなのじゃ🎅",
+    "url": "https://www.youtube.com/watch?v=nlXS123lrAQ",
+    "upcoming": true,
+    "start": "2026-12-24T10:00:00Z"
+  },
+  {
     "date": "2026-12-23",
     "type": "stream",
-    "title": "【JSP2】ジャンプスケアが多すぎるJSP2の特別手当なのじゃ！",
-    "url": "https://www.youtube.com/watch?v=9imkQEoF1LI",
-    "upcoming": true,
-    "start": "2026-12-23T10:00:00Z"
+    "title": "【のじゃEnglish】通勤通学のお供に！English studyのじゃ！",
+    "url": "https://www.youtube.com/watch?v=AgJEPWlaSA4"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "stream",
+    "title": "【JSP2】特別手当に挑戦するもぽわぽわすぎて苦戦のじゃ…",
+    "url": "https://www.youtube.com/watch?v=9imkQEoF1LI"
   },
   {
     "date": "2026-12-22",
