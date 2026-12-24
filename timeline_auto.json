@@ -1,11 +1,23 @@
 [
   {
+    "date": "2026-12-25",
+    "type": "stream",
+    "title": "？？？",
+    "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I",
+    "upcoming": true,
+    "start": "2026-12-25T11:00:00Z"
+  },
+  {
     "date": "2026-12-24",
     "type": "stream",
-    "title": "【🔒メン限】おぬしらにクリスマスプレゼントなのじゃ🎅",
-    "url": "https://www.youtube.com/watch?v=nlXS123lrAQ",
-    "upcoming": true,
-    "start": "2026-12-24T10:00:00Z"
+    "title": "おぬしらにクリスマスプレゼントなのじゃ🎅",
+    "url": "https://www.youtube.com/watch?v=nlXS123lrAQ"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "short",
+    "title": "距離感の詰め方がヤバすぎるホロライブの先輩 #響咲リオナ #熱千めら",
+    "url": "https://www.youtube.com/watch?v=X-9Uaal_LZQ"
   },
   {
     "date": "2026-12-23",
