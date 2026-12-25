@@ -1,5 +1,31 @@
 [
   {
+    "title": "怪物",
+    "artist": "YOASOBI",
+    "category": "cover",
+    "url": "https://www.youtube.com/watch?v=Bz-0fr1EdS8",
+    "streamDate": "2026-12-26",
+    "singers": [
+      "百灯キョーコ",
+      "熱千めら",
+      "鈴鳴つづり",
+      "宙科そぴあ"
+    ]
+  },
+  {
+    "title": "おちゃめ機能",
+    "artist": "ゴジマジP feat. 重音テト",
+    "category": "cover",
+    "url": "https://www.youtube.com/watch?v=oH10Bd3oK7I",
+    "streamDate": "2026-12-25",
+    "singers": [
+      "百灯キョーコ",
+      "熱千めら",
+      "鈴鳴つづり",
+      "宙科そぴあ"
+    ]
+  },
+  {
     "title": "平行線",
     "artist": "さユり",
     "category": "clip",
